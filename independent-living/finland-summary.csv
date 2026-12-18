@@ -1,0 +1,4 @@
+"sample","municipalities","observations","pearson_r"
+"Observed pairs only",182,456,0.0922924089106285
+"Municipal mean imputation",183,549,0.106405017095196
+"After imputation and IQR filter",178,511,0.114613377057572
