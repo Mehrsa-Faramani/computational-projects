@@ -1,0 +1,11 @@
+{
+  "name": "delivery-route-planner",
+  "description": "Delivery scheduling with multiple depots and directed travel costs",
+  "private": true,
+  "scripts": {
+    "example": "node examples/run_example.js",
+    "test": "node --test tests/*.test.js",
+    "benchmark": "node benchmarks/run_synthetic.js"
+  },
+  "engines": { "node": ">=20" }
+}
