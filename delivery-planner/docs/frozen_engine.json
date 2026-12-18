@@ -1,0 +1,7 @@
+{
+  "origin": "v0.12 operational engine; preserved without modification during the presentation stage",
+  "sha256": {
+    "planner-engine.js": "eef40b71e9b68e35d9d55b6fad45a0a57bdb7c532cfba4ad917664c8e57978df",
+    "planner-worker.js": "161f4fa7cbd1890d5cf10a489efd88ed3ba40494d1a372109393f2b9a0882a55"
+  }
+}
